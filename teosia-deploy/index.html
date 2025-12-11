@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Téosia Atelier — Créations couture</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Téosia Atelier — créations couture sobres, pièces uniques et commandes personnalisées.">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- En-tête avec logo et menu -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <!-- Remplace logo-teosia.jpeg par ton vrai fichier de logo -->
+        <img src="images/logo-teosia.jpeg" alt="Logo Téosia Atelier" class="brand-logo">
+      </a>
+
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="primary-nav">
+        ☰
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#home">Accueil</a></li>
+          <li><a href="#gallery">Galerie</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="hero-subtitle">Atelier de couture 100% fait main</p>
+        <h1>Téosia Atelier</h1>
+        <p class="hero-text">
+          <p>
+            Tout d'abord, laissez moi vous raconter pourquoi TEOSIA.
+            </p>
+            <p>La famille est au coeur de cette inspiration et de cette passion
+              </p>
+            <p>Teo : Téophane, le prénom de mon grand-père
+            </p>
+            <p>
+            Sia : Thérésia, le prénom de ma grand-mère
+            </p>
+            <p>
+              Une décision qui s'est imposée de façon naturelle. 
+            </p>
+        </p>
+        <a href="#gallery" class="btn btn-primary">Découvrir les créations</a>
+      </div>
+    </section>
+
+    <!-- Galerie -->
+    <section id="gallery" class="section gallery-section">
+  <div class="container">
+    <h2>Galerie</h2>
+    <p class="section-intro">
+      Quelques exemples de créations. Cliquez sur une image pour l’agrandir.
+    </p>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <figure class="gallery-item">
+        <img src="images/creation-1.jpg" alt="Création couture 1" loading="lazy">
+        <figcaption>Pochette simili cuir / Intérieur coton jaune</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="images/creation-2.jpg" alt="Création couture 2" loading="lazy">
+        <figcaption>Sac trendy simili cuir marron</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="images/creation-3.jpg" alt="Création couture 3" loading="lazy">
+        <figcaption>Sac cabas en velours rouge - Ajustable grâce à sa bandoulière</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="images/creation-4.jpg" alt="Création couture 4" loading="lazy">
+        <figcaption>Sac cabas simili cuir rose - Différents coloris</figcaption>
+</figure>
+
+        <figure class="gallery-item">
+        <img src="images/creation-5.jpg" alt="Création couture 5" loading="lazy">
+        <figcaption>Pochette simili cuir blanc - Différents coloris</figcaption>
+</figure>
+
+        <figure class="gallery-item">
+        <img src="images/creation-6.jpg" alt="Création couture 6" loading="lazy">
+        <figcaption>Petite pochette avec rivets - Inspiration</figcaption>
+</figure>
+
+        <figure class="gallery-item">
+        <img src="images/creation-7.jpg" alt="Création couture 7" loading="lazy">
+        <figcaption>Pochette avec passepoil bleu électrique</figcaption>
+</figure>
+
+        <figure class="gallery-item">
+        <img src="images/creation-8.jpg" alt="Création couture 8" loading="lazy">
+        <figcaption>Pochette simili cuir rose avec sa chainette - Deux façons de la porter </figcaption>
+
+      </figure>
+    </div>
+  </div>
+</section>
+
+          </figure>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Lightbox (agrandissement image) -->
+<div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Agrandissement d’image">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" aria-label="Fermer">✕</button>
+    <img src="" alt="" class="lightbox-img">
+    <p class="lightbox-caption"></p>
+  </div>
+</div>
+
+      </div>
+    </div>
+
+    <!-- À propos -->
+    <section id="about" class="section about-section">
+      <div class="container two-col">
+        <div class="about-text">
+          <h2>À propos de Téosia Atelier</h2>
+            <p>
+          Créer en pièce unique, c’est donner une âme à chaque création.
+          </p>
+          <p>
+Chez Téosia Atelier, chaque sac ou accessoire est conçu avec intention, en privilégiant les matériaux naturels et les finitions soignées.
+<p>
+Votre pièce est la seule à exister : elle vous appartient vraiment.
+          </p>
+        </div>
+
+        <!---
+        <div class="about-image">
+          <img src="images/atelier-1.jpg" alt="Atelier de couture Téosia" loading="lazy">
+        </div>
+-->
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section services-section">
+      <div class="container">
+        <h2></h2>
+        <div class="services-grid">
+          <article class="service-card">
+            <h3>Pièces uniques</h3>
+            <p>Créations de pièces uniques, dans des matières sélectionnées avec soin.</p>
+          </article>
+          <article class="service-card">
+            <h3>Commandes personnalisées</h3>
+            <p>Création sur-mesure : pochettes,sacs… adaptés à vos envies et vos mesures.</p>
+             </article>
+        <article class="service-card">
+            <h3>Les actualités</h3>
+            <p>Venez découvrir toutes les nouveautés et informations sur notre compte Instagram : @teosia_atelier </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact-section">
+  <div class="container two-col">
+
+    <div>
+      <h2>Contact</h2>
+      <p class="section-intro">
+        Pour une commande, un devis ou une question, n’hésitez pas à m’écrire.
+      </p>
+      
+<form id="contactForm"
+      class="contact-form"
+      action="https://formspree.io/f/xvgewvod"
+      method="POST">
+
+  <!-- Objet du mail que tu recevras -->
+  <input type="hidden" name="_subject" value="Nouveau message depuis le site Téosia Atelier">
+
+  <label>
+    Nom
+    <input type="text" name="name" required>
+  </label>
+
+  <label>
+    Email
+    <input type="email" name="_replyto" required>
+  </label>
+
+  <label>
+    Message
+    <textarea name="message" rows="5" required></textarea>
+  </label>
+
+  <button type="submit" class="btn btn-primary" id="contactSubmitBtn">
+    <span class="btn-text">Envoyer</span>
+    <span class="btn-loader" aria-hidden="true"></span>
+  </button>
+
+  <p class="form-status" aria-live="polite"></p>
+</form>
+
+
+</section>
+
+    </div>
+
+    <!--<div class="contact-image">
+      //<img src="atelier-2.jpg" alt="Détails d’une création couture" loading="lazy">
+    //</div>
+    -->
+  </div>
+</section>
+
+
+      </p>
+    </div>
+
+    <div class="contact-image">
+      <img src="images/atelier-1.jpeg" alt="Détails d’une création couture" loading="lazy">
+    </div>
+
+  </div>
+</section>
+
+
+    
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Téosia Atelier — Ile de La Réunion</p>
+    </div>
+  </footer>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
